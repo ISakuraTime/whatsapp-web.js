@@ -18,8 +18,8 @@ importers:
         specifier: ^2.6.9
         version: 2.7.0
       node-webpmux:
-        specifier: 3.1.7
-        version: 3.1.7
+        specifier: 3.2.1
+        version: 3.2.1
       puppeteer:
         specifier: ^24.31.0
         version: 24.37.5
@@ -164,6 +164,7 @@ packages:
 
   '@sinonjs/text-encoding@0.7.3':
     resolution: {integrity: sha512-DE427ROAphMQzU4ENbliGYrBSYPXF+TtLg9S8vzeA+OF4ZKzoDdzfL8sxuMUGS/lgRhM6j1URSk9ghf7Xo1tyA==}
+    deprecated: 'Deprecated: no longer maintained, as we are not depending on it'
 
   '@tootallnate/quickjs-emscripten@0.23.0':
     resolution: {integrity: sha512-C5Mc6rdnsaJDjO3UpGW/CQTHtCKaYlScZTly4JIu97Jxo/odCiH0ITnDXSJPTOrEKk/ycSZ0AOgTmkDtkOsvIA==}
@@ -1165,8 +1166,8 @@ packages:
       encoding:
         optional: true
 
-  node-webpmux@3.1.7:
-    resolution: {integrity: sha512-ySkL4lBCto86OyQ0blAGzylWSECcn5I0lM3bYEhe75T8Zxt/BFUMHa8ktUguR7zwXNdS/Hms31VfSsYKN1383g==}
+  node-webpmux@3.2.1:
+    resolution: {integrity: sha512-MKgpq9nFgo44pIVNx/umD3nkqb2E8oqQTfmstVsfNdx9uV4cX7a4LqA+d8AZd3v5tgJXwENKUFsXNP3bRLP8nQ==}
 
   nopt@7.2.1:
     resolution: {integrity: sha512-taM24ViiimT/XntxbPyJQzCG+p4EKOpgD3mxFwW38mGjVUrfERQOeY4EDHjdnptttfHuHQXFx+lTP08Q+mLa/w==}
@@ -2792,7 +2793,7 @@ snapshots:
     dependencies:
       whatwg-url: 5.0.0
 
-  node-webpmux@3.1.7: {}
+  node-webpmux@3.2.1: {}
 
   nopt@7.2.1:
     dependencies:
